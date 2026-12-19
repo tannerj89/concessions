@@ -1,0 +1,15 @@
+{
+  "name": "Bluejacket Concessions",
+  "short_name": "Concessions",
+  "description": "Concessions order calculator for Mitchell Community Schools",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1d44a8",
+  "theme_color": "#1d44a8",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
